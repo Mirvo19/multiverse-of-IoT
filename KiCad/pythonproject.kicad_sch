@@ -1701,6 +1701,16 @@
 		)
 		(uuid "752cd714-83d3-48fe-982a-98349c1c0f1b")
 	)
+	(text "switches to switch between modes\n"
+		(exclude_from_sim no)
+		(at 58.166 139.192 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "84cd379a-8312-4177-8ffd-b0ea90a5c271")
+	)
 	(text "D:Y"
 		(exclude_from_sim no)
 		(at 118.872 152.146 0)
@@ -1740,6 +1750,26 @@
 			)
 		)
 		(uuid "bc747bd6-c2c5-4f80-b315-3ff40bb4a0af")
+	)
+	(text "drum mode"
+		(exclude_from_sim no)
+		(at 73.914 133.604 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cbbe0aed-22d5-4ad1-b009-812c92d60394")
+	)
+	(text "canvas mode\n"
+		(exclude_from_sim no)
+		(at 79.756 121.412 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e4f3d6e3-4d3c-4b17-b7c9-2f8d05ef36c3")
 	)
 	(text "D:R"
 		(exclude_from_sim no)
@@ -1802,10 +1832,10 @@
 		(uuid "65cbbada-ad0d-4815-955d-75a0818e6876")
 	)
 	(junction
-		(at 44.45 156.21)
+		(at 67.31 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "75ebc2e0-c309-4006-987c-fcdff404231e")
+		(uuid "7bae49fd-9c2d-463c-8ed0-4a2290c8ba79")
 	)
 	(junction
 		(at 92.71 156.21)
@@ -1839,7 +1869,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 130.81) (xy 100.33 130.81)
+			(xy 67.31 130.81) (xy 100.33 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1856,16 +1886,6 @@
 			(type default)
 		)
 		(uuid "0439d652-8e2d-4107-8c50-4c9f3cbb827b")
-	)
-	(wire
-		(pts
-			(xy 44.45 156.21) (xy 72.39 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "053ca192-1d30-49df-9cc3-321b7ddc251c")
 	)
 	(wire
 		(pts
@@ -1899,7 +1919,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 156.21) (xy 44.45 156.21)
+			(xy 60.96 156.21) (xy 67.31 156.21)
 		)
 		(stroke
 			(width 0)
@@ -1926,6 +1946,16 @@
 			(type default)
 		)
 		(uuid "0dd8d042-705e-4a08-a168-8156795ad9dc")
+	)
+	(wire
+		(pts
+			(xy 67.31 156.21) (xy 72.39 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f3ec88e-2374-4767-9355-c52d69ba5173")
 	)
 	(wire
 		(pts
@@ -2069,7 +2099,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 128.27) (xy 36.83 128.27)
+			(xy 67.31 128.27) (xy 60.96 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2109,7 +2139,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 133.35) (xy 44.45 130.81)
+			(xy 67.31 133.35) (xy 67.31 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2169,7 +2199,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 128.27) (xy 36.83 156.21)
+			(xy 60.96 128.27) (xy 60.96 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2209,7 +2239,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 143.51) (xy 44.45 156.21)
+			(xy 67.31 143.51) (xy 67.31 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2269,7 +2299,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 118.11) (xy 97.79 118.11)
+			(xy 67.31 118.11) (xy 97.79 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2875,7 +2905,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 44.45 138.43 90)
+		(at 67.31 138.43 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2886,7 +2916,7 @@
 		(fields_autoplaced yes)
 		(uuid "486c6167-257a-4d48-981d-1978036bf6f5")
 		(property "Reference" "SW2"
-			(at 45.72 137.1599 90)
+			(at 68.58 137.1599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2897,7 +2927,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 45.72 139.6999 90)
+			(at 68.58 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2908,7 +2938,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 138.43 0)
+			(at 62.23 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2919,7 +2949,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 138.43 0)
+			(at 62.23 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2930,7 +2960,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 44.45 138.43 0)
+			(at 67.31 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +3506,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 44.45 123.19 90)
+		(at 67.31 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3487,7 +3517,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ef594d8-eb4c-41b2-9b5d-3be70950a287")
 		(property "Reference" "SW1"
-			(at 45.72 121.9199 90)
+			(at 68.58 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3498,7 +3528,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 45.72 124.4599 90)
+			(at 68.58 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3509,7 +3539,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 123.19 0)
+			(at 62.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3520,7 +3550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 123.19 0)
+			(at 62.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,7 +3561,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 44.45 123.19 0)
+			(at 67.31 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
